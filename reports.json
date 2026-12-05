@@ -63,6 +63,13 @@
       "title": "OSS #008 — littlefs",
       "path": "oss/2026-11-27-littlefs.html",
       "description": "組み込み向けファイルシステムの耐電源断設計と、メタデータペア・Copy-on-Write。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "oss",
+      "title": "OSS #009 — libuv",
+      "path": "oss/2026-12-05-libuv.html",
+      "description": "クロスプラットフォームの非同期I/Oと、ワーカープール・完了通知の設計。"
     }
   ]
 }
