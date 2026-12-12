@@ -70,6 +70,13 @@
       "title": "OSS #009 — libuv",
       "path": "oss/2026-12-05-libuv.html",
       "description": "クロスプラットフォームの非同期I/Oと、ワーカープール・完了通知の設計。"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "oss",
+      "title": "OSS #010 — OpenSSL",
+      "path": "oss/2026-12-12-openssl.html",
+      "description": "TLSと暗号処理のライブラリ。BIOによるI/O抽象化と非ブロッキングハンドシェイクの設計。"
     }
   ]
 }
