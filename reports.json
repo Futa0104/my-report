@@ -77,6 +77,13 @@
       "title": "OSS #010 — OpenSSL",
       "path": "oss/2026-12-12-openssl.html",
       "description": "TLSと暗号処理のライブラリ。BIOによるI/O抽象化と非ブロッキングハンドシェイクの設計。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "oss",
+      "title": "OSS #011 — Expat",
+      "path": "oss/2026-12-19-expat.html",
+      "description": "ストリーム型XMLパーサーと、分割入力・解析状態の保持・一時停止と再開の設計。"
     }
   ]
 }
